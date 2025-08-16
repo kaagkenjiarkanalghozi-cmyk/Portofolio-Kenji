@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Kenji</title>
+  <!-- Import Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ff4e50, #f9d423);
+      color: #fff;
+      text-align: center;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    h2 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    }
+
+    p {
+      margin: 8px 0;
+      font-size: 1.1rem;
+    }
+
+    img {
+      width: 160px;
+      border-radius: 15px;
+      margin-top: 20px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 25px;
+      background: #fff;
+      color: #ff4e50;
+      font-weight: 600;
+      border-radius: 30px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #ff4e50;
+      color: #fff;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+      transform: translateY(-2px);
+    }
+
+    /* Modal */
+    .modal {
+      display: none; /* Awalnya disembunyikan */
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.6);
+      justify-content: center;
+      align-items: center;
+    }
+
+    .modal-content {
+      background: #fff;
+      color: #333;
+      padding: 25px;
+      border-radius: 15px;
+      text-align: center;
+      max-width: 350px;
+      width: 90%;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+      animation: fadeIn 0.3s ease;
+    }
+
+    .modal-content h3 {
+      margin-bottom: 10px;
+      color: #ff4e50;
+    }
+
+    .close {
+      position: absolute;
+      top: 20px;
+      right: 30px;
+      font-size: 2rem;
+      font-weight: bold;
+      color: #fff;
+      cursor: pointer;
+    }
+
+    .ig-link {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 8px 18px;
+      background: #ff4e50;
+      color: #fff;
+      border-radius: 20px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+
+    .ig-link:hover {
+      background: #e60073;
+      transform: scale(1.05);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.8); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+  <h2>Selamat Datang di Proyek Ku!</h2>
+  <p>WELL!!</p>
+  <p>Mau Kenalan???</p>
+  <p>Kenalin Aku <strong>Kenji</strong> 😎</p>
+  <img src="HW gw.jpg" alt="Foto Kenji">
+  <br>
+  <button class="btn" onclick="openModal()">Kenalan Yuk!</button>
+
+  <!-- Modal -->
+  <div id="myModal" class="modal">
+    <div class="modal-content">
+      <h3>Perkenalan</h3>
+      <p><strong>Nama:</strong> Kenji Arkan Al Ghozi</p>
+      <p><strong>Kelas:</strong> 3USB</p>
+      <p><strong>TTL:</strong> 22-09-11, Karawang Jawa Barat</p>
+      <p><strong>Hobi:</strong> Main Musik 🎶</p>
+      <a href="https://www.instagram.com/Kenghz" target="_blank" class="ig-link">📸 IG: @Kenghz</a>
+    </div>
+    <span class="close" onclick="closeModal()">&times;</span>
+  </div>
+
+  <script>
+    function openModal() {
+      document.getElementById("myModal").style.display = "flex";
+    }
+
+    function closeModal() {
+      document.getElementById("myModal").style.display = "none";
+    }
+
+    // Tutup modal kalau klik di luar kotak
+    window.onclick = function(event) {
+      const modal = document.getElementById("myModal");
+      if (event.target === modal) {
+        closeModal();
+      }
+    }
+  </script>
+</body>
+</html>
